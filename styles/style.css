@@ -57,7 +57,7 @@
 
 .cover {
     position: relative;
-    padding: 160px 50px 50px 50px;
+    padding: 155px 50px 50px 50px;
     background-image: url("../images/cover.jpg");
     background-size: cover;
     background-position: center;
@@ -79,12 +79,16 @@
 }
 
 .cover__title {
-    margin-bottom: 105px;
+    margin-bottom: 97px;
     font-family: 'Raleway', sans-serif;
     font-size: 100px;
     font-weight: bold;
-    line-height: 131%;
+    line-height: 135%;
     letter-spacing: 30%;
+}
+
+.cover__title .aligned-text_center {
+    padding-left: 30px;
 }
 
 .cover__description {
