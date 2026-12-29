@@ -87,10 +87,6 @@
     letter-spacing: 30%;
 }
 
-.cover__title .aligned-text_center {
-    padding-left: 30px;
-}
-
 .cover__description {
     display: flex;
     justify-content: space-between;

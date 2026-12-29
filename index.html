@@ -35,9 +35,11 @@
         <div class="cover__content">
           <h1 class="cover__title">
             <span class="aligned-text letter-spacing-extended aligned-text_left">Оно</span>
-            <span class="aligned-text letter-spacing-extended aligned-text_center">тебе</span>
+            <span class="aligned-text letter-spacing-extended aligned-text_center">
+              теб<span class="no-letter-spacing">е</span> <!-- иначе слово будет не точно по центру (из-за letter-spacing поле последней буквы) -->
+            </span>
             <span class="aligned-text letter-spacing-extended aligned-text_right">
-              над<span class="no-letter-spacing">о</span>
+              над<span class="no-letter-spacing">о</span> <!-- иначе слово будет не точно по правому краю (из-за letter-spacing поле последней буквы) -->
             </span>
           </h1>
           <div class="cover__description">
