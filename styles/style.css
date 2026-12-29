@@ -3,16 +3,16 @@
     grid-template-columns: 1fr min-content 1fr;
     align-items: center;
     height: 293px;
+    margin: 0 50px;
 }
 
-.header__menu,
-.footer__menu {
-    justify-self: center;
+.header__menu {
+    justify-self: left;
 }
 
 .header__links-list {
     display: flex;
-    gap: 30px;
+    gap: 32px;
     list-style: circle;
 }
 
@@ -38,7 +38,7 @@
 }
 
 .header__logo-image {
-    width: 148px;
+    width: 133px;
 }
 
 .address {
@@ -50,10 +50,11 @@
     font-size: 18px;
     font-style: normal;
     font-weight: 400;
+    line-height: 24.3px;
 }
 
 .header__address {
-    max-width: 220px;
+    max-width: 239px;
 }
 
 .cover {
@@ -278,6 +279,10 @@
 .footer address {
     justify-self: left;
     max-width: 265px;
+}
+
+.footer__menu {
+    justify-self: center;
 }
 
 .footer__menu-list-item {
