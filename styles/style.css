@@ -100,8 +100,7 @@
 
 .bet-button {
     height: 51px;
-    background: transparent;
-    /* or none */
+    background: none;
     border-width: 1px;
     border-style: solid;
     border-color: inherit;
@@ -261,17 +260,20 @@
     grid-row: 3;
     grid-column: 3;
     font-size: 20px;
-    font-style: normal;
+    font-family: Raleway;
     font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
     line-height: 24px;
+    letter-spacing: 0%;
 }
 
 .footer {
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     min-height: 180px;
-    padding-top: 1px;
-    margin-top: 180px;
+    /* padding-top: 1px; */
+    margin: 180px 50px 0;
 }
 
 .footer address {
